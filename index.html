@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Anmol Gupta | Business Analyst & Data Strategist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Accessibility skip link -->
+    <a href="#main-content" class="skip-link" aria-label="Skip to main content">Skip to main content</a>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <div class="logo" aria-label="Anmol Gupta logo">Anmol Gupta</div>
+            <ul class="nav-links" role="list">
+                <li><a href="#home" aria-label="Navigate to Home section">Home</a></li>
+                <li><a href="#about" aria-label="Navigate to About section">About</a></li>
+                <li><a href="#education" aria-label="Navigate to Education section">Education</a></li>
+                <li><a href="#experience" aria-label="Navigate to Experience section">Experience</a></li>
+                <li><a href="#projects" aria-label="Navigate to Projects section">Projects</a></li>
+                <li><a href="#skills" aria-label="Navigate to Skills section">Skills</a></li>
+                <li><a href="#contact" aria-label="Navigate to Contact section">Contact</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Toggle mobile menu" role="button" tabindex="0" aria-expanded="false">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero" aria-label="Hero introduction">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight gradient-text">Anmol Gupta</span></h1>
+                <p class="tagline"> Consultant  |  Business Analyst</p>
+                <a href="#projects" class="btn primary-btn gradient-btn" aria-label="View my work portfolio">View My Work</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section" aria-label="About me biography">
+            <h2 class="section-title"><span class="section-title-accent">About</span> Me</h2>
+            <div class="container">
+                <p class="fade-in-text">I am a Consultant who enjoys turning complexity into clarity through data, strategy, and structured problem solving. With experience spanning business analytics, process transformation, and strategic research, I strive to bridge the gap between insights and execution. My work is driven by curiosity, analytical rigor, and a commitment to creating measurable impact. Turning insights into strategy and strategy into results.</p>
+                <a href="Anmol_Gupta_Resume.pdf" class="btn secondary-btn gradient-border-btn" download aria-label="Download resume PDF">Download Resume</a>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section bg-alt" aria-label="Professional work experience">
+            <h2 class="section-title"><span class="section-title-accent">Work</span> Experience</h2>
+            <div class="container grid-layout">
+                <article class="card experience-card" onclick="openModal('exp-modal-1')" role="button" tabindex="0" aria-label="View Consulting Intern details">
+                    <h3>Consulting Intern</h3>
+                    <p>RT-MSSU VC’s Office</p>
+                    <div class="hover-content">Click to view impact & achievements →</div>
+                </article>
+                <article class="card experience-card" onclick="openModal('exp-modal-2')" role="button" tabindex="0" aria-label="View Business Analyst Intern details">
+                    <h3>Business Analyst Intern</h3>
+                    <p>Sapio Analytics</p>
+                    <div class="hover-content">Click to view impact & achievements →</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section" aria-label="Featured analytics projects">
+            <h2 class="section-title"><span class="section-title-accent">Featured</span> Projects</h2>
+            <div class="container grid-layout">
+                <article class="card project-card" onclick="openModal('proj-modal-1')" role="button" tabindex="0" aria-label="View Smart India Hackathon project">
+                    <div class="card-overlay">
+                        <h3>Smart India Hackathon Solution</h3>
+                    </div>
+                </article>
+                <article class="card project-card" onclick="openModal('proj-modal-2')" role="button" tabindex="0" aria-label="View Consumer Insight project">
+                    <div class="card-overlay">
+                        <h3>Consumer Insight & Brand Sentiment</h3>
+                    </div>
+                </article>
+                <article class="card project-card" onclick="openModal('proj-modal-3')" role="button" tabindex="0" aria-label="View Business Forecasting project">
+                    <div class="card-overlay">
+                        <h3>Business Forecasting Analytics</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-alt" aria-label="Technical skills and proficiency">
+            <h2 class="section-title"><span class="section-title-accent">Core</span> Skills</h2>
+            <div class="container skills-container">
+                <div class="skill" title="Experience: Processed 30M+ records, advanced analytics">
+                    <span class="skill-name">Python</span>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-bar" data-progress="90%"></div>
+                    </div>
+                </div>
+                <div class="skill" title="Experience: Optimized complex queries for large databases">
+                    <span class="skill-name">SQL</span>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-bar" data-progress="85%"></div>
+                    </div>
+                </div>
+                <div class="skill" title="Experience: Created interactive dashboards for C-suite">
+                    <span class="skill-name">Power BI / Tableau</span>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-bar" data-progress="80%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section" aria-label="Contact information and form">
+            <h2 class="section-title"><span class="section-title-accent">Let's</span> Connect</h2>
+            <div class="container">
+                <p class="contact-details">📞 +91 9518341601 | ✉️ anmol.iam8@gmail.com</p>
+                <form id="contactForm" aria-label="Contact form">
+                    <input type="text" id="name" placeholder="Your Name" required aria-label="Your full name">
+                    <input type="email" id="email" placeholder="Your Email" required aria-label="Your email address">
+                    <textarea id="message" rows="5" placeholder="Your Message" required aria-label="Your message content"></textarea>
+                    <button type="submit" class="btn primary-btn gradient-btn">Send Message</button>
+                    <p id="formMessage" style="display:none; margin-top: 10px;" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Dynamic Modal (enhanced with CSS fade-in) -->
+    <div id="dynamic-modal" class="modal" role="dialog" aria-modal="true" aria-label="Project or experience details">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()" aria-label="Close modal">&times;</span>
+            <h2 id="modal-title">Title</h2>
+            <p id="modal-body">Description goes here...</p>
+            <a href="#" id="modal-link" class="btn secondary-btn gradient-border-btn" style="display:none;" target="_blank" rel="noopener noreferrer">View Workflow</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
